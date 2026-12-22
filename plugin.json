@@ -1,7 +1,7 @@
 {
   "id": "local.monitor-mod",
   "name": "Monitor 修改版",
-  "version": "1.1.10",
+  "version": "1.2.0",
   "apiVersion": 1,
   "minCoreVersion": "0.2.23",
   "description": "Monitor 的修改版：侧栏额度条支持切换「剩余百分比」，会话输出/输入与缓存命中按含子代理的全量精确统计。",
