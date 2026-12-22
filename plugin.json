@@ -1,0 +1,28 @@
+{
+  "id": "local.monitor-mod",
+  "name": "Monitor 修改版",
+  "version": "1.1.10",
+  "apiVersion": 1,
+  "minCoreVersion": "0.2.23",
+  "description": "Monitor 的修改版：侧栏额度条支持切换「剩余百分比」，会话输出/输入与缓存命中按含子代理的全量精确统计。",
+  "author": "1977807206（基于 KimiCode+ Monitor 1.1.8 修改）",
+  "license": "MIT",
+  "hostVersions": [
+    "1.*"
+  ],
+  "entry": {
+    "renderer": "renderer.js",
+    "settings": "settings.js"
+  },
+  "capabilities": [
+    "metrics:read",
+    "ui:sidebar",
+    "ui:settings",
+    "storage"
+  ],
+  "upstream": {
+    "repo": "wssz527/kimicode-plus",
+    "commit": "570c6860ca869970e6eb003c1060c0e0653647e0",
+    "license": "MIT"
+  }
+}

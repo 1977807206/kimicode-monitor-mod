@@ -1,0 +1,30 @@
+KimiCode+ Monitor
+=================
+
+界面结构、样式、交互与中文文案移植自 bfjnbvf/kimi-code-monitor
+(tag v3.8.1, commit 570c6860ca869970e6eb003c1060c0e0653647e0, MIT License)。
+上游版权声明见同目录的 LICENSE。
+
+Rive 运行时（rive.js / rive.wasm）与形象资源
+kimi_avatar_web-PnsTWI-X.riv 沿用上游的分发方式；素材为 Kimi 官方形象，
+来源与上游相同。
+
+余额数据层的读取模型移植自用户自有项目 Kimi Work+（internal/quota/），
+端点、解析规则与测试数据见 internal/quota/ 的源码。
+
+本地修改
+--------
+本插件是 KimiCode+ Monitor 1.1.8 的修改版（维护者 1977807206），包含以下改动：
+
+1. 额度显示方式与匀速参照线
+- 设置页新增「额度显示方式」开关，可在「已用百分比」与「剩余百分比」之间切换；
+- 剩余模式下进度条按剩余比例填充，配色按剩余量告警，匀速参照竖标按剩余时间比例镜像定位；
+- 数据层透传核心 quota.balances 返回的 remainingPercent。
+
+2. 会话用量全量精确统计
+- 数据层为每个会话维护按「代理 id + stepId」去重的全量 step 集合，首次进入会话时通过
+  核心 cache.turns 的 before 参数分页拉取全部历史 step，后续定时刷新与实时事件增量合并；
+- 侧栏输出、输入、缓存命中率以及「子代理」模块的代理与模型分项统一按该全量集合计算并覆盖显示；
+- 速度数值与折线图继续使用近期 step 样本。
+
+其余功能保持上游 1.1.8 行为。原作版权与许可见同目录 LICENSE。
