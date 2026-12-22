@@ -11,7 +11,7 @@ KimiCode+ 官方增强插件 **Monitor**（基于适配版 1.1.8）的本地修�
 1. 先进入 Kimi Code「设置 → 插件 → KimiCode+」，停用官方 **Monitor**（`kimicode-plus.monitor`）。两者使用相同的侧栏元素 id，同时启用会互相冲突。
 2. 点击右上角 **+ 本地安装**（部分版本显示为「安装本地增强插件」），选择本仓库目录，或下载 [Releases](https://github.com/1977807206/kimicode-monitor-mod/releases) 里的 zip 压缩包。
 3. 核对能力与上游声明（申请 `metrics:read`、`ui:sidebar`、`ui:settings`、`storage` 四项），勾选授权并完成安装。
-4. 安装后默认停用，在插件列表手动启用「Monitor 修改版」。官方 Monitor 已有的额度显示方式偏好与布局可在「设置 → 插件 → KimiCode+ → Monitor 修改版 → 设置」中调整。
+4. 安装后默认停用，在插件列表手动启用「Monitor 修改版」。额度显示方式、迷你模式与面板模块布局在「设置 → 插件 → KimiCode+ → Monitor 修改版 → 设置」及侧栏长按面板中调整。本插件有独立的配置存储，安装后会记住自己的显示偏好。
 
 ## 功能改动
 
